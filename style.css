@@ -1,0 +1,40 @@
+.container header {
+    background-color: #C71518;
+}
+ul li a {
+}
+.container header nav {
+    background-color: #D10323;
+}
+#hero .hero_header .light {
+}
+.container #hero {
+    background-image: url(images/%E5%9C%96.jpg);
+}
+.container #about {
+    background-image: -webkit-linear-gradient(270deg,rgba(22,180,173,1.00) 0%,rgba(255,241,241,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(22,180,173,1.00) 0%,rgba(255,241,241,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(22,180,173,1.00) 0%,rgba(255,241,241,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(22,180,173,1.00) 0%,rgba(255,241,241,1.00) 100%);
+}
+.container .banner .parallax {
+}
+.container .banner {
+}
+.container .copyright {
+    background-color: #9E27AA;
+}
+.container #contact .button {
+    background-color: #11B015;
+}
+.container .banner {
+}
+.container {
+}
+.container .banner {
+    background-color: #8E181A;
+}
+
+
+.container #contact .button {
+}
